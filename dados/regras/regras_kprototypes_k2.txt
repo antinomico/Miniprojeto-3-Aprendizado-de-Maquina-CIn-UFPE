@@ -1,0 +1,44 @@
+K-Prototypes k=2 — regras da árvore explicativa
+Cobertura e precisão calculadas nas amostras de treino e teste.
+
+Folha 3: SE fibra_optica = 0 E mensalidade_rs <= 81.2899971 E chamados_suporte <= 3.5 ENTÃO Cluster 2.
+Teste: 567 clientes; cobertura 37.88%; precisão 100.0%.
+
+Folha 6: SE fibra_optica = 0 E mensalidade_rs <= 71.55999756 E chamados_suporte > 3.5 E forma_pagamento != Pix ENTÃO Cluster 2.
+Teste: 17 clientes; cobertura 1.14%; precisão 94.1%.
+
+Folha 7: SE fibra_optica = 0 E mensalidade_rs <= 71.55999756 E chamados_suporte > 3.5 E forma_pagamento = Pix ENTÃO Cluster 2.
+Teste: 11 clientes; cobertura 0.73%; precisão 81.8%.
+
+Folha 8: SE fibra_optica = 0 E mensalidade_rs <= 81.2899971 E chamados_suporte > 3.5 E mensalidade_rs > 71.55999756 ENTÃO Cluster 1.
+Teste: 8 clientes; cobertura 0.53%; precisão 62.5%.
+
+Folha 11: SE fibra_optica = 0 E mensalidade_rs > 81.2899971 E chamados_suporte <= 2.5 E mensalidade_rs <= 86 ENTÃO Cluster 2.
+Teste: 30 clientes; cobertura 2.00%; precisão 100.0%.
+
+Folha 13: SE fibra_optica = 0 E mensalidade_rs > 86 E chamados_suporte <= 2.5 E mensalidade_rs <= 87.34000015 ENTÃO Cluster 2.
+Teste: 9 clientes; cobertura 0.60%; precisão 100.0%.
+
+Folha 14: SE fibra_optica = 0 E mensalidade_rs > 87.34000015 E chamados_suporte <= 2.5 ENTÃO Cluster 2.
+Teste: 3 clientes; cobertura 0.20%; precisão 0.0%.
+
+Folha 15: SE fibra_optica = 0 E mensalidade_rs > 81.2899971 E chamados_suporte > 2.5 ENTÃO Cluster 1.
+Teste: 9 clientes; cobertura 0.60%; precisão 100.0%.
+
+Folha 18: SE fibra_optica = 1 E mensalidade_rs <= 82.79000092 E chamados_suporte <= 0.5 ENTÃO Cluster 2.
+Teste: 9 clientes; cobertura 0.60%; precisão 100.0%.
+
+Folha 21: SE fibra_optica = 1 E mensalidade_rs <= 75.40000153 E chamados_suporte > 0.5 E tipo_contrato != Mensal ENTÃO Cluster 2.
+Teste: 2 clientes; cobertura 0.13%; precisão 100.0%.
+
+Folha 22: SE fibra_optica = 1 E mensalidade_rs <= 75.40000153 E chamados_suporte > 0.5 E tipo_contrato = Mensal ENTÃO Cluster 2.
+Teste: 4 clientes; cobertura 0.27%; precisão 25.0%.
+
+Folha 24: SE fibra_optica = 1 E mensalidade_rs <= 77.86000061 E chamados_suporte > 0.5 E mensalidade_rs > 75.40000153 ENTÃO Cluster 1.
+Teste: 6 clientes; cobertura 0.40%; precisão 33.3%.
+
+Folha 25: SE fibra_optica = 1 E mensalidade_rs <= 82.79000092 E chamados_suporte > 0.5 E mensalidade_rs > 77.86000061 ENTÃO Cluster 1.
+Teste: 39 clientes; cobertura 2.61%; precisão 97.4%.
+
+Folha 26: SE fibra_optica = 1 E mensalidade_rs > 82.79000092 ENTÃO Cluster 1.
+Teste: 783 clientes; cobertura 52.30%; precisão 100.0%.

@@ -1,0 +1,6 @@
+﻿campo,problema,tratamento,registros
+atrasos_6m,Ausente ou fora do intervalo 0–6,Imputação pela mediana do tipo de contrato,43
+forma_pagamento,Valor não canônico ou ausente,Padronização para o domínio oficial,110
+id_cliente,Cliente repetido 2 vezes,Retenção de uma ocorrência,20
+mensalidade_rs,Ausente ou fora do intervalo R$ 10–500,Imputação pela mediana do tipo de contrato,132
+tipo_contrato,Valor não canônico ou ausente,Padronização para o domínio oficial,106

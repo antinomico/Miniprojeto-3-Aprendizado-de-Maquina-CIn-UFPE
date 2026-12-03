@@ -1,0 +1,125 @@
+DBSCAN principal — regras da árvore explicativa
+Cobertura e precisão calculadas nas amostras de treino e teste.
+
+Folha 6: SE forma_pagamento != Boleto E forma_pagamento != Cartão E tipo_contrato != Mensal E tipo_contrato != Bienal E tempo_cliente_meses <= 39.5 E atrasos_6m <= 1.5 ENTÃO Cluster 8.
+Teste: 70 clientes; cobertura 4.68%; precisão 90.0%.
+
+Folha 7: SE forma_pagamento != Boleto E forma_pagamento != Cartão E tipo_contrato != Mensal E tipo_contrato != Bienal E tempo_cliente_meses <= 39.5 E atrasos_6m > 1.5 ENTÃO Ruído.
+Teste: 10 clientes; cobertura 0.67%; precisão 80.0%.
+
+Folha 9: SE forma_pagamento != Boleto E forma_pagamento != Cartão E tipo_contrato != Mensal E tipo_contrato != Bienal E tempo_cliente_meses > 39.5 E tempo_cliente_meses <= 53.5 ENTÃO Ruído.
+Teste: 12 clientes; cobertura 0.80%; precisão 75.0%.
+
+Folha 10: SE forma_pagamento != Boleto E forma_pagamento != Cartão E tipo_contrato != Mensal E tipo_contrato != Bienal E tempo_cliente_meses > 53.5 ENTÃO Ruído.
+Teste: 10 clientes; cobertura 0.67%; precisão 100.0%.
+
+Folha 13: SE forma_pagamento != Boleto E forma_pagamento != Cartão E tipo_contrato != Mensal E tipo_contrato = Bienal E atrasos_6m <= 1.5 E tempo_cliente_meses <= 41.5 ENTÃO Cluster 7.
+Teste: 54 clientes; cobertura 3.61%; precisão 92.6%.
+
+Folha 14: SE forma_pagamento != Boleto E forma_pagamento != Cartão E tipo_contrato != Mensal E tipo_contrato = Bienal E atrasos_6m <= 1.5 E tempo_cliente_meses > 41.5 ENTÃO Ruído.
+Teste: 10 clientes; cobertura 0.67%; precisão 90.0%.
+
+Folha 15: SE forma_pagamento != Boleto E forma_pagamento != Cartão E tipo_contrato != Mensal E tipo_contrato = Bienal E atrasos_6m > 1.5 ENTÃO Ruído.
+Teste: 13 clientes; cobertura 0.87%; precisão 76.9%.
+
+Folha 19: SE forma_pagamento != Boleto E forma_pagamento != Cartão E tipo_contrato = Mensal E tempo_cliente_meses <= 64.5 E chamados_suporte <= 4.5 E debito_automatico = 0 ENTÃO Cluster 4.
+Teste: 163 clientes; cobertura 10.89%; precisão 95.1%.
+
+Folha 20: SE forma_pagamento != Boleto E forma_pagamento != Cartão E tipo_contrato = Mensal E tempo_cliente_meses <= 64.5 E chamados_suporte <= 4.5 E debito_automatico = 1 ENTÃO Cluster 4.
+Teste: 39 clientes; cobertura 2.61%; precisão 76.9%.
+
+Folha 21: SE forma_pagamento != Boleto E forma_pagamento != Cartão E tipo_contrato = Mensal E tempo_cliente_meses <= 64.5 E chamados_suporte > 4.5 ENTÃO Ruído.
+Teste: 8 clientes; cobertura 0.53%; precisão 100.0%.
+
+Folha 22: SE forma_pagamento != Boleto E forma_pagamento != Cartão E tipo_contrato = Mensal E tempo_cliente_meses > 64.5 ENTÃO Ruído.
+Teste: 6 clientes; cobertura 0.40%; precisão 83.3%.
+
+Folha 27: SE forma_pagamento != Boleto E forma_pagamento = Cartão E tipo_contrato != Mensal E tipo_contrato != Anual E tempo_cliente_meses <= 45.5 E chamados_suporte <= 2.5 ENTÃO Cluster 9.
+Teste: 78 clientes; cobertura 5.21%; precisão 88.5%.
+
+Folha 28: SE forma_pagamento != Boleto E forma_pagamento = Cartão E tipo_contrato != Mensal E tipo_contrato != Anual E tempo_cliente_meses <= 45.5 E chamados_suporte > 2.5 ENTÃO Cluster 9.
+Teste: 26 clientes; cobertura 1.74%; precisão 53.8%.
+
+Folha 29: SE forma_pagamento != Boleto E forma_pagamento = Cartão E tipo_contrato != Mensal E tipo_contrato != Anual E tempo_cliente_meses > 45.5 ENTÃO Ruído.
+Teste: 6 clientes; cobertura 0.40%; precisão 66.7%.
+
+Folha 32: SE forma_pagamento != Boleto E forma_pagamento = Cartão E tipo_contrato != Mensal E tipo_contrato = Anual E atrasos_6m <= 1.5 E chamados_suporte <= 3.5 ENTÃO Cluster 5.
+Teste: 84 clientes; cobertura 5.61%; precisão 95.2%.
+
+Folha 33: SE forma_pagamento != Boleto E forma_pagamento = Cartão E tipo_contrato != Mensal E tipo_contrato = Anual E atrasos_6m <= 1.5 E chamados_suporte > 3.5 ENTÃO Cluster 5.
+Teste: 13 clientes; cobertura 0.87%; precisão 84.6%.
+
+Folha 35: SE forma_pagamento != Boleto E forma_pagamento = Cartão E tipo_contrato != Mensal E tipo_contrato = Anual E atrasos_6m > 1.5 E mensalidade_rs <= 75.58000183 ENTÃO Cluster 5.
+Teste: 8 clientes; cobertura 0.53%; precisão 75.0%.
+
+Folha 36: SE forma_pagamento != Boleto E forma_pagamento = Cartão E tipo_contrato != Mensal E tipo_contrato = Anual E atrasos_6m > 1.5 E mensalidade_rs > 75.58000183 ENTÃO Ruído.
+Teste: 19 clientes; cobertura 1.27%; precisão 36.8%.
+
+Folha 40: SE forma_pagamento != Boleto E forma_pagamento = Cartão E tipo_contrato = Mensal E tempo_cliente_meses <= 55.5 E atrasos_6m <= 3.5 E chamados_suporte <= 4.5 ENTÃO Cluster 2.
+Teste: 250 clientes; cobertura 16.70%; precisão 96.8%.
+
+Folha 41: SE forma_pagamento != Boleto E forma_pagamento = Cartão E tipo_contrato = Mensal E tempo_cliente_meses <= 55.5 E atrasos_6m <= 3.5 E chamados_suporte > 4.5 ENTÃO Cluster 2.
+Teste: 15 clientes; cobertura 1.00%; precisão 53.3%.
+
+Folha 42: SE forma_pagamento != Boleto E forma_pagamento = Cartão E tipo_contrato = Mensal E tempo_cliente_meses <= 55.5 E atrasos_6m > 3.5 ENTÃO Ruído.
+Teste: 4 clientes; cobertura 0.27%; precisão 100.0%.
+
+Folha 44: SE forma_pagamento != Boleto E forma_pagamento = Cartão E tipo_contrato = Mensal E tempo_cliente_meses > 55.5 E tempo_cliente_meses <= 61.5 ENTÃO Ruído.
+Teste: 7 clientes; cobertura 0.47%; precisão 57.1%.
+
+Folha 45: SE forma_pagamento != Boleto E forma_pagamento = Cartão E tipo_contrato = Mensal E tempo_cliente_meses > 61.5 ENTÃO Ruído.
+Teste: 6 clientes; cobertura 0.40%; precisão 100.0%.
+
+Folha 51: SE forma_pagamento = Boleto E tipo_contrato != Mensal E tipo_contrato != Anual E tempo_cliente_meses <= 49.5 E atrasos_6m <= 1.5 E chamados_suporte <= 3.5 ENTÃO Cluster 1.
+Teste: 89 clientes; cobertura 5.95%; precisão 94.4%.
+
+Folha 52: SE forma_pagamento = Boleto E tipo_contrato != Mensal E tipo_contrato != Anual E tempo_cliente_meses <= 49.5 E atrasos_6m <= 1.5 E chamados_suporte > 3.5 ENTÃO Ruído.
+Teste: 4 clientes; cobertura 0.27%; precisão 75.0%.
+
+Folha 54: SE forma_pagamento = Boleto E tipo_contrato != Mensal E tipo_contrato != Anual E tempo_cliente_meses <= 49.5 E atrasos_6m > 1.5 E debito_automatico = 0 ENTÃO Cluster 1.
+Teste: 10 clientes; cobertura 0.67%; precisão 80.0%.
+
+Folha 55: SE forma_pagamento = Boleto E tipo_contrato != Mensal E tipo_contrato != Anual E tempo_cliente_meses <= 49.5 E atrasos_6m > 1.5 E debito_automatico = 1 ENTÃO Ruído.
+Teste: 11 clientes; cobertura 0.73%; precisão 90.9%.
+
+Folha 56: SE forma_pagamento = Boleto E tipo_contrato != Mensal E tipo_contrato != Anual E tempo_cliente_meses > 49.5 ENTÃO Ruído.
+Teste: 6 clientes; cobertura 0.40%; precisão 100.0%.
+
+Folha 60: SE forma_pagamento = Boleto E tipo_contrato != Mensal E tipo_contrato = Anual E tempo_cliente_meses <= 35.5 E chamados_suporte <= 4.5 ENTÃO Cluster 3.
+Teste: 109 clientes; cobertura 7.28%; precisão 95.4%.
+
+Folha 61: SE forma_pagamento = Boleto E tipo_contrato != Mensal E tipo_contrato = Anual E tempo_cliente_meses <= 50.5 E chamados_suporte <= 4.5 E tempo_cliente_meses > 35.5 ENTÃO Cluster 3.
+Teste: 12 clientes; cobertura 0.80%; precisão 50.0%.
+
+Folha 62: SE forma_pagamento = Boleto E tipo_contrato != Mensal E tipo_contrato = Anual E tempo_cliente_meses <= 50.5 E chamados_suporte > 4.5 ENTÃO Ruído.
+Teste: 9 clientes; cobertura 0.60%; precisão 66.7%.
+
+Folha 63: SE forma_pagamento = Boleto E tipo_contrato != Mensal E tipo_contrato = Anual E tempo_cliente_meses > 50.5 ENTÃO Ruído.
+Teste: 7 clientes; cobertura 0.47%; precisão 100.0%.
+
+Folha 68: SE forma_pagamento = Boleto E tipo_contrato = Mensal E tempo_cliente_meses <= 49.5 E chamados_suporte <= 4.5 E atrasos_6m <= 2.5 E debito_automatico = 0 ENTÃO Cluster 6.
+Teste: 190 clientes; cobertura 12.69%; precisão 100.0%.
+
+Folha 69: SE forma_pagamento = Boleto E tipo_contrato = Mensal E tempo_cliente_meses <= 49.5 E chamados_suporte <= 4.5 E atrasos_6m <= 2.5 E debito_automatico = 1 ENTÃO Cluster 6.
+Teste: 55 clientes; cobertura 3.67%; precisão 100.0%.
+
+Folha 71: SE forma_pagamento = Boleto E tipo_contrato = Mensal E tempo_cliente_meses <= 49.5 E chamados_suporte <= 4.5 E atrasos_6m > 2.5 E fibra_optica = 0 ENTÃO Cluster 6.
+Teste: 16 clientes; cobertura 1.07%; precisão 100.0%.
+
+Folha 72: SE forma_pagamento = Boleto E tipo_contrato = Mensal E tempo_cliente_meses <= 49.5 E chamados_suporte <= 4.5 E atrasos_6m > 2.5 E fibra_optica = 1 ENTÃO Cluster 6.
+Teste: 21 clientes; cobertura 1.40%; precisão 90.5%.
+
+Folha 74: SE forma_pagamento = Boleto E tipo_contrato = Mensal E tempo_cliente_meses <= 49.5 E chamados_suporte > 4.5 E mensalidade_rs <= 98.96500015 ENTÃO Ruído.
+Teste: 7 clientes; cobertura 0.47%; precisão 28.6%.
+
+Folha 75: SE forma_pagamento = Boleto E tipo_contrato = Mensal E tempo_cliente_meses <= 49.5 E chamados_suporte > 4.5 E mensalidade_rs > 98.96500015 ENTÃO Cluster 6.
+Teste: 8 clientes; cobertura 0.53%; precisão 37.5%.
+
+Folha 78: SE forma_pagamento = Boleto E tipo_contrato = Mensal E tempo_cliente_meses > 49.5 E tempo_cliente_meses <= 63.5 E mensalidade_rs <= 77.45999908 ENTÃO Cluster 6.
+Teste: 5 clientes; cobertura 0.33%; precisão 100.0%.
+
+Folha 79: SE forma_pagamento = Boleto E tipo_contrato = Mensal E tempo_cliente_meses > 49.5 E tempo_cliente_meses <= 63.5 E mensalidade_rs > 77.45999908 ENTÃO Cluster 6.
+Teste: 13 clientes; cobertura 0.87%; precisão 84.6%.
+
+Folha 80: SE forma_pagamento = Boleto E tipo_contrato = Mensal E tempo_cliente_meses > 63.5 ENTÃO Ruído.
+Teste: 14 clientes; cobertura 0.94%; precisão 64.3%.

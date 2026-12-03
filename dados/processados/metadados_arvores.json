@@ -1,0 +1,86 @@
+{
+  "semente": 42,
+  "fracao_teste": 0.3,
+  "estratificacao_teste": "DBSCAN principal",
+  "n_dobras_cv": 5,
+  "n_treino": 3493,
+  "n_teste": 1497,
+  "atributos": [
+    "tempo_cliente_meses",
+    "mensalidade_rs",
+    "chamados_suporte",
+    "atrasos_6m",
+    "tipo_contrato",
+    "forma_pagamento",
+    "fibra_optica",
+    "debito_automatico"
+  ],
+  "selecao": "um erro padrão; profundidade máxima até 6; menor número médio de folhas",
+  "configuracoes": [
+    {
+      "modelo": "K-Means k=2",
+      "criterion": "gini",
+      "max_depth": 5,
+      "min_samples_leaf": 15,
+      "profundidade_real": 5,
+      "folhas": 14,
+      "f1_cv": 0.9833834538306603,
+      "desvio_f1_cv": 0.00526113473961474,
+      "melhor_f1_cv_compacta": 0.9842724024102697,
+      "limiar_um_erro_padrao": 0.9830072578862983,
+      "melhor_f1_cv_irrestrita": 0.9842724024102697
+    },
+    {
+      "modelo": "K-Means k=6",
+      "criterion": "gini",
+      "max_depth": 5,
+      "min_samples_leaf": 15,
+      "profundidade_real": 5,
+      "folhas": 30,
+      "f1_cv": 0.9372246045533574,
+      "desvio_f1_cv": 0.008815321143632362,
+      "melhor_f1_cv_compacta": 0.9372246045533574,
+      "limiar_um_erro_padrao": 0.9332822730892268,
+      "melhor_f1_cv_irrestrita": 0.9375849014958149
+    },
+    {
+      "modelo": "K-Prototypes k=2",
+      "criterion": "entropy",
+      "max_depth": 5,
+      "min_samples_leaf": 15,
+      "profundidade_real": 5,
+      "folhas": 14,
+      "f1_cv": 0.9872062412281737,
+      "desvio_f1_cv": 0.0019195092475294377,
+      "melhor_f1_cv_compacta": 0.9872062412281737,
+      "limiar_um_erro_padrao": 0.9863478105959906,
+      "melhor_f1_cv_irrestrita": 0.9872062412281737
+    },
+    {
+      "modelo": "K-Prototypes k=6",
+      "criterion": "entropy",
+      "max_depth": 5,
+      "min_samples_leaf": 30,
+      "profundidade_real": 5,
+      "folhas": 28,
+      "f1_cv": 0.8799631619531784,
+      "desvio_f1_cv": 0.015244436858901523,
+      "melhor_f1_cv_compacta": 0.8844838542953374,
+      "limiar_um_erro_padrao": 0.8764677690004598,
+      "melhor_f1_cv_irrestrita": 0.8926391546335536
+    },
+    {
+      "modelo": "DBSCAN principal",
+      "criterion": "gini",
+      "max_depth": 6,
+      "min_samples_leaf": 15,
+      "profundidade_real": 6,
+      "folhas": 41,
+      "f1_cv": 0.8899063215778182,
+      "desvio_f1_cv": 0.003176892667425946,
+      "melhor_f1_cv_compacta": 0.8899063215778182,
+      "limiar_um_erro_padrao": 0.8884855719855013,
+      "melhor_f1_cv_irrestrita": 0.8943595288671125
+    }
+  ]
+}

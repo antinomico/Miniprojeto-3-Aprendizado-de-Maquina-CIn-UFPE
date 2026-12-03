@@ -1,0 +1,2 @@
+﻿solucao,representacao,eps,min_samples,n_clusters,n_agrupados,ruido_pct,cobertura_pct,centrais_pct,maior_cluster_pct,menor_cluster_pct,admissivel,tempo_ajuste_s,silhouette,silhouette_gower,silhouette_propria,CH,DB,admissivel_operacional
+principal,Euclidiana Z,1.144,10,9,4236,15.110220440881761,84.88977955911824,64.96993987975952,24.338999055712936,4.2728989612842305,True,0.22767369899884216,0.10564198344945908,0.34124040603637695,0.10564198344945908,204.06115064037164,2.4860461439768096,True

@@ -1,0 +1,13 @@
+﻿categoria,quantidade,atributo,percentual
+Mensal,2751,tipo_contrato,55.13026052104208
+Anual,1199,tipo_contrato,24.028056112224448
+Bienal,1015,tipo_contrato,20.34068136272545
+Desconhecido,25,tipo_contrato,0.501002004008016
+Boleto,1963,forma_pagamento,39.33867735470942
+Cartão,1737,forma_pagamento,34.809619238476955
+Pix,1270,forma_pagamento,25.450901803607213
+Desconhecido,20,forma_pagamento,0.40080160320641284
+1,2834,fibra_optica,56.793587174348694
+0,2156,fibra_optica,43.206412825651306
+0,3010,debito_automatico,60.32064128256513
+1,1980,debito_automatico,39.67935871743487

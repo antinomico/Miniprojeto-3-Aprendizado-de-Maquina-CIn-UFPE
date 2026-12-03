@@ -1,0 +1,38 @@
+﻿verificacao,ocorrencias_invalidas
+ID ausente,0
+ID repetido,0
+ID tratado não encontrado no CSV bruto,0
+tempo_cliente_meses: ausentes,0
+mensalidade_rs: ausentes,0
+chamados_suporte: ausentes,0
+atrasos_6m: ausentes,0
+tipo_contrato: ausentes,0
+forma_pagamento: ausentes,0
+fibra_optica: ausentes,0
+debito_automatico: ausentes,0
+mensalidade_ausente: ausentes,0
+atrasos_ausente: ausentes,0
+contrato_ausente: ausentes,0
+pagamento_ausente: ausentes,0
+data_corte: ausentes,0
+data_aquisicao_cliente: ausentes,0
+tempo_cliente_meses: não finitos,0
+mensalidade_rs: não finitos,0
+chamados_suporte: não finitos,0
+atrasos_6m: não finitos,0
+tempo_cliente_meses: não inteiro ou negativo,0
+chamados_suporte: não inteiro ou negativo,0
+atrasos_6m: não inteiro ou negativo,0
+mensalidade fora de R$ 10–500,0
+atrasos fora de 0–6,0
+tipo_contrato: categoria inválida,0
+forma_pagamento: categoria inválida,0
+fibra_optica: não binário,0
+debito_automatico: não binário,0
+mensalidade_ausente: não binário,0
+atrasos_ausente: não binário,0
+contrato_ausente: não binário,0
+pagamento_ausente: não binário,0
+data de corte não constante,0
+aquisição posterior ao corte,0
+tempo de cliente divergente das datas,0

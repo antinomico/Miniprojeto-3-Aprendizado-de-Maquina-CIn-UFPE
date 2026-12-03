@@ -1,0 +1,6 @@
+﻿modelo,folhas,regras_sem_teste,condicoes_medias
+DBSCAN principal,41,0,5.439024390243903
+K-Means k=2,14,0,3.4285714285714284
+K-Means k=6,30,0,4.566666666666666
+K-Prototypes k=2,14,0,3.5714285714285716
+K-Prototypes k=6,28,0,4.535714285714286

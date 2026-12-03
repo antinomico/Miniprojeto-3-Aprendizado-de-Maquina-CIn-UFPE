@@ -1,0 +1,85 @@
+{
+  "semente": 42,
+  "linhas": 4990,
+  "atributos": [
+    "tempo_cliente_meses",
+    "mensalidade_rs",
+    "chamados_suporte",
+    "atrasos_6m",
+    "tipo_contrato",
+    "forma_pagamento",
+    "fibra_optica",
+    "debito_automatico"
+  ],
+  "colunas_referencia": [
+    "tempo_cliente_meses",
+    "mensalidade_rs",
+    "chamados_suporte",
+    "atrasos_6m",
+    "tipo_contrato_Anual",
+    "tipo_contrato_Bienal",
+    "tipo_contrato_Desconhecido",
+    "tipo_contrato_Mensal",
+    "forma_pagamento_Boleto",
+    "forma_pagamento_Cartão",
+    "forma_pagamento_Desconhecido",
+    "forma_pagamento_Pix",
+    "fibra_optica",
+    "debito_automatico"
+  ],
+  "indices_categoricos_kprototypes": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "mapas_categoricos": {
+    "tipo_contrato": {
+      "Anual": 0,
+      "Bienal": 1,
+      "Desconhecido": 2,
+      "Mensal": 3
+    },
+    "forma_pagamento": {
+      "Boleto": 0,
+      "Cartão": 1,
+      "Desconhecido": 2,
+      "Pix": 3
+    },
+    "fibra_optica": {
+      "0": 0,
+      "1": 1
+    },
+    "debito_automatico": {
+      "0": 0,
+      "1": 1
+    }
+  },
+  "standard_scaler": {
+    "media": {
+      "tempo_cliente_meses": 24.71803607214429,
+      "mensalidade_rs": 83.46139478957917,
+      "chamados_suporte": 1.7142284569138277,
+      "atrasos_6m": 1.0458917835671342
+    },
+    "escala": {
+      "tempo_cliente_meses": 15.530616712211549,
+      "mensalidade_rs": 18.13277790100754,
+      "chamados_suporte": 1.4375782477307177,
+      "atrasos_6m": 0.9507396953157701
+    }
+  },
+  "entradas": {
+    "base_churn_nova_tratada.xlsx": "f20b0de84fda37ae6e578fcf426271ab9968152ae97ea85856da83e0e4b938a3",
+    "base_churn_original.csv": "4f5d117bf1629be9c9c9d8d05617359708eeec9a0358f6c8925db6d02d08f8b5"
+  },
+  "versoes": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "openpyxl": "3.1.5",
+    "scipy": "1.17.0"
+  }
+}

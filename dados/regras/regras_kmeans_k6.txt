@@ -1,0 +1,92 @@
+K-Means k=6 — regras da árvore explicativa
+Cobertura e precisão calculadas nas amostras de treino e teste.
+
+Folha 5: SE fibra_optica = 0 E atrasos_6m <= 1.5 E tempo_cliente_meses <= 43.5 E chamados_suporte <= 3.5 E mensalidade_rs <= 86.25 ENTÃO Cluster 5.
+Teste: 379 clientes; cobertura 25.32%; precisão 97.6%.
+
+Folha 6: SE fibra_optica = 0 E atrasos_6m <= 1.5 E tempo_cliente_meses <= 43.5 E chamados_suporte <= 3.5 E mensalidade_rs > 86.25 ENTÃO Cluster 6.
+Teste: 7 clientes; cobertura 0.47%; precisão 85.7%.
+
+Folha 8: SE fibra_optica = 0 E atrasos_6m <= 1.5 E tempo_cliente_meses <= 43.5 E chamados_suporte > 3.5 E mensalidade_rs <= 60.95999908 ENTÃO Cluster 5.
+Teste: 6 clientes; cobertura 0.40%; precisão 66.7%.
+
+Folha 9: SE fibra_optica = 0 E atrasos_6m <= 1.5 E tempo_cliente_meses <= 43.5 E chamados_suporte > 3.5 E mensalidade_rs > 60.95999908 ENTÃO Cluster 2.
+Teste: 18 clientes; cobertura 1.20%; precisão 100.0%.
+
+Folha 12: SE fibra_optica = 0 E atrasos_6m <= 1.5 E tempo_cliente_meses > 43.5 E tempo_cliente_meses <= 48.5 E mensalidade_rs <= 62.70499992 ENTÃO Cluster 5.
+Teste: 8 clientes; cobertura 0.53%; precisão 87.5%.
+
+Folha 13: SE fibra_optica = 0 E atrasos_6m <= 1.5 E tempo_cliente_meses > 43.5 E tempo_cliente_meses <= 48.5 E mensalidade_rs > 62.70499992 ENTÃO Cluster 3.
+Teste: 7 clientes; cobertura 0.47%; precisão 85.7%.
+
+Folha 15: SE fibra_optica = 0 E atrasos_6m <= 1.5 E tempo_cliente_meses > 48.5 E mensalidade_rs <= 56.05500031 ENTÃO Cluster 3.
+Teste: 4 clientes; cobertura 0.27%; precisão 100.0%.
+
+Folha 16: SE fibra_optica = 0 E atrasos_6m <= 1.5 E tempo_cliente_meses > 48.5 E mensalidade_rs > 56.05500031 ENTÃO Cluster 3.
+Teste: 29 clientes; cobertura 1.94%; precisão 100.0%.
+
+Folha 20: SE fibra_optica = 0 E atrasos_6m > 1.5 E tempo_cliente_meses <= 47.5 E mensalidade_rs <= 81.83499908 E chamados_suporte <= 3.5 ENTÃO Cluster 1.
+Teste: 155 clientes; cobertura 10.35%; precisão 98.7%.
+
+Folha 21: SE fibra_optica = 0 E atrasos_6m > 1.5 E tempo_cliente_meses <= 47.5 E mensalidade_rs <= 81.83499908 E chamados_suporte > 3.5 ENTÃO Cluster 1.
+Teste: 12 clientes; cobertura 0.80%; precisão 58.3%.
+
+Folha 23: SE fibra_optica = 0 E atrasos_6m > 1.5 E tempo_cliente_meses <= 21 E mensalidade_rs > 81.83499908 ENTÃO Cluster 1.
+Teste: 12 clientes; cobertura 0.80%; precisão 58.3%.
+
+Folha 24: SE fibra_optica = 0 E atrasos_6m > 1.5 E tempo_cliente_meses <= 47.5 E mensalidade_rs > 81.83499908 E tempo_cliente_meses > 21 ENTÃO Cluster 1.
+Teste: 2 clientes; cobertura 0.13%; precisão 50.0%.
+
+Folha 26: SE fibra_optica = 0 E atrasos_6m > 1.5 E tempo_cliente_meses > 47.5 E tempo_cliente_meses <= 56.5 ENTÃO Cluster 3.
+Teste: 7 clientes; cobertura 0.47%; precisão 71.4%.
+
+Folha 27: SE fibra_optica = 0 E atrasos_6m > 1.5 E tempo_cliente_meses > 56.5 ENTÃO Cluster 3.
+Teste: 8 clientes; cobertura 0.53%; precisão 100.0%.
+
+Folha 32: SE fibra_optica = 1 E chamados_suporte <= 2.5 E atrasos_6m <= 1.5 E tempo_cliente_meses <= 39.5 E mensalidade_rs <= 77 ENTÃO Cluster 5.
+Teste: 5 clientes; cobertura 0.33%; precisão 100.0%.
+
+Folha 33: SE fibra_optica = 1 E chamados_suporte <= 2.5 E atrasos_6m <= 1.5 E tempo_cliente_meses <= 39.5 E mensalidade_rs > 77 ENTÃO Cluster 6.
+Teste: 330 clientes; cobertura 22.04%; precisão 99.7%.
+
+Folha 35: SE fibra_optica = 1 E chamados_suporte <= 2.5 E atrasos_6m <= 1.5 E tempo_cliente_meses > 39.5 E tempo_cliente_meses <= 43.5 ENTÃO Cluster 3.
+Teste: 22 clientes; cobertura 1.47%; precisão 45.5%.
+
+Folha 36: SE fibra_optica = 1 E chamados_suporte <= 2.5 E atrasos_6m <= 1.5 E tempo_cliente_meses > 43.5 ENTÃO Cluster 3.
+Teste: 53 clientes; cobertura 3.54%; precisão 98.1%.
+
+Folha 39: SE fibra_optica = 1 E chamados_suporte <= 2.5 E atrasos_6m > 1.5 E tempo_cliente_meses <= 42.5 E mensalidade_rs <= 79.40999985 ENTÃO Cluster 1.
+Teste: 5 clientes; cobertura 0.33%; precisão 60.0%.
+
+Folha 40: SE fibra_optica = 1 E chamados_suporte <= 2.5 E atrasos_6m > 1.5 E tempo_cliente_meses <= 42.5 E mensalidade_rs > 79.40999985 ENTÃO Cluster 4.
+Teste: 142 clientes; cobertura 9.49%; precisão 99.3%.
+
+Folha 42: SE fibra_optica = 1 E chamados_suporte <= 2.5 E atrasos_6m > 1.5 E tempo_cliente_meses > 42.5 E atrasos_6m <= 2.5 ENTÃO Cluster 3.
+Teste: 21 clientes; cobertura 1.40%; precisão 76.2%.
+
+Folha 43: SE fibra_optica = 1 E chamados_suporte <= 2.5 E atrasos_6m > 2.5 E tempo_cliente_meses > 42.5 ENTÃO Cluster 4.
+Teste: 10 clientes; cobertura 0.67%; precisão 70.0%.
+
+Folha 47: SE fibra_optica = 1 E chamados_suporte > 2.5 E atrasos_6m <= 1.5 E tempo_cliente_meses <= 32.5 ENTÃO Cluster 2.
+Teste: 146 clientes; cobertura 9.75%; precisão 99.3%.
+
+Folha 48: SE fibra_optica = 1 E chamados_suporte > 2.5 E atrasos_6m <= 1.5 E tempo_cliente_meses <= 40.5 E tempo_cliente_meses > 32.5 ENTÃO Cluster 2.
+Teste: 11 clientes; cobertura 0.73%; precisão 72.7%.
+
+Folha 50: SE fibra_optica = 1 E chamados_suporte > 2.5 E atrasos_6m <= 1.5 E tempo_cliente_meses > 40.5 E chamados_suporte <= 3.5 ENTÃO Cluster 3.
+Teste: 10 clientes; cobertura 0.67%; precisão 100.0%.
+
+Folha 51: SE fibra_optica = 1 E chamados_suporte > 3.5 E atrasos_6m <= 1.5 E tempo_cliente_meses > 40.5 ENTÃO Cluster 3.
+Teste: 9 clientes; cobertura 0.60%; precisão 11.1%.
+
+Folha 54: SE fibra_optica = 1 E chamados_suporte > 2.5 E atrasos_6m > 1.5 E chamados_suporte <= 3.5 E tempo_cliente_meses <= 38.5 ENTÃO Cluster 4.
+Teste: 41 clientes; cobertura 2.74%; precisão 97.6%.
+
+Folha 55: SE fibra_optica = 1 E chamados_suporte > 2.5 E atrasos_6m > 1.5 E chamados_suporte <= 3.5 E tempo_cliente_meses > 38.5 ENTÃO Cluster 4.
+Teste: 6 clientes; cobertura 0.40%; precisão 0.0%.
+
+Folha 57: SE fibra_optica = 1 E chamados_suporte > 3.5 E atrasos_6m > 1.5 E atrasos_6m <= 2.5 ENTÃO Cluster 2.
+Teste: 27 clientes; cobertura 1.80%; precisão 92.6%.
+
+Folha 58: SE fibra_optica = 1 E chamados_suporte > 3.5 E atrasos_6m > 2.5 ENTÃO Cluster 4.
+Teste: 5 clientes; cobertura 0.33%; precisão 80.0%.

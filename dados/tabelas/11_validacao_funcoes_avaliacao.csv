@@ -1,0 +1,33 @@
+﻿teste,resultado
+Intra por centróide = 1,OK
+Inter por centróide = 10,OK
+Intra por pares = 2,OK
+Inter por pares = 10,OK
+Matriz por pares simétrica,OK
+Silhouette manual,OK
+Silhouette pré-calculada,OK
+CH = 50,OK
+"DB = 0,2",OK
+ARI invariante à numeração,OK
+Silhouette indefinida: um grupo,OK
+Silhouette indefinida: todo ruído,OK
+Silhouette indefinida: todos unitários,OK
+Avaliação comum usa três clientes,OK
+Cobertura individual = 75%,OK
+Intra por pares indefinida para singleton,OK
+Distância mista = sqrt(6),OK
+"Gower (0,1) = 0,75",OK
+"Gower (1,2) = 0,25",OK
+Gower diagonal nula,OK
+Cotovelo em curva com queda acentuada,OK
+Abstenção em curva linear,OK
+Abstenção em curva constante,OK
+Empate resolvido pela Silhouette,OK
+BIC mantém mínimo na fronteira,OK
+Critério de classificação dura: cálculo manual,OK
+Critério de classificação dura exclui partições com ruído,OK
+GMM auxiliar: dois componentes no exemplo controlado,OK
+Gower real: formato e intervalo,OK
+Mista real: formato e simetria,OK
+Votação se abstém sem partições válidas,OK
+"Gower completo: dimensão, simetria e intervalo",OK

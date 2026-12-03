@@ -1,0 +1,31 @@
+﻿gamma,criterio,k
+0.1,Elbow,6
+0.1,Calinski-Harabasz,2
+0.1,Davies-Bouldin,5
+0.1,Silhouette,2
+0.1,BIC (GMM auxiliar),15
+0.25,Elbow,6
+0.25,Calinski-Harabasz,2
+0.25,Davies-Bouldin,5
+0.25,Silhouette,2
+0.25,BIC (GMM auxiliar),15
+0.5,Elbow,6
+0.5,Calinski-Harabasz,2
+0.5,Davies-Bouldin,5
+0.5,Silhouette,2
+0.5,BIC (GMM auxiliar),15
+1.0,Elbow,6
+1.0,Calinski-Harabasz,2
+1.0,Davies-Bouldin,5
+1.0,Silhouette,2
+1.0,BIC (GMM auxiliar),15
+2.0,Elbow,7
+2.0,Calinski-Harabasz,2
+2.0,Davies-Bouldin,2
+2.0,Silhouette,2
+2.0,BIC (GMM auxiliar),15
+4.0,Elbow,5
+4.0,Calinski-Harabasz,3
+4.0,Davies-Bouldin,9
+4.0,Silhouette,3
+4.0,BIC (GMM auxiliar),15

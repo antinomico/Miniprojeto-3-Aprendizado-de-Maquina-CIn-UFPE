@@ -1,0 +1,30 @@
+﻿verificacao,aprovado
+Entradas disponíveis,True
+Identificadores únicos,True
+Mesma população nas atribuições,True
+Oito atributos permitidos,True
+Referência sem rótulo,True
+Cinco configurações consolidadas,True
+Sem atributos proibidos: 01_base_clustering.csv,True
+Sem atributos proibidos: 02_indicadores_auditoria.csv,True
+Sem atributos proibidos: 03_espaco_referencia.csv,True
+Sem atributos proibidos: 04_base_kprototypes.csv,True
+Sem atributos proibidos: 05_base_kprototypes_codificada.csv,True
+Sem atributos proibidos: 06_espaco_minmax.csv,True
+Sem atributos proibidos: 06_espaco_nenhuma.csv,True
+Sem atributos proibidos: 06_espaco_robust.csv,True
+Sem atributos proibidos: 07_atribuicoes_kmeans.csv,True
+Sem atributos proibidos: 08_atribuicoes_kprototypes.csv,True
+Sem atributos proibidos: 09_atribuicoes_dbscan.csv,True
+Sem atributos proibidos: 10_atribuicoes_integradas.csv,True
+Sem atributos proibidos: 11_predicoes_arvores_teste.csv,True
+Sem atributos proibidos: 12_divisao_arvores.csv,True
+Atribuições íntegras: K-Means k=2,True
+Atribuições íntegras: K-Means k=6,True
+Atribuições íntegras: K-Prototypes k=2,True
+Atribuições íntegras: K-Prototypes k=6,True
+Atribuições íntegras: DBSCAN principal,True
+Regras validadas,True
+Modelos explicativos exportados,True
+Regras em texto exportadas,True
+Coberturas válidas,True

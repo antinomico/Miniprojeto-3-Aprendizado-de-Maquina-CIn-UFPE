@@ -1,0 +1,74 @@
+{
+  "configuracao": {
+    "init": "k-means++",
+    "n_init": 20,
+    "max_iter": 300,
+    "tol": 0.0001,
+    "algorithm": "lloyd",
+    "random_state": 42
+  },
+  "ks_testados": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "votacao": {
+    "votos": {
+      "Elbow": 6,
+      "Calinski-Harabasz": 2,
+      "Davies-Bouldin": 5,
+      "Silhouette": 2,
+      "BIC (GMM auxiliar)": 15
+    },
+    "contagem": {
+      "2": 2,
+      "5": 1,
+      "6": 1,
+      "15": 1
+    },
+    "empatados": [
+      2
+    ],
+    "k_escolhido": 2,
+    "bic_na_fronteira": true
+  },
+  "k_principal": 2,
+  "k_alternativo": 6,
+  "sementes_estabilidade": [
+    42,
+    7,
+    19,
+    73,
+    101
+  ],
+  "fracao_subamostra": 0.8,
+  "rotulos_exportados": "1 a k",
+  "colunas_modelo": [
+    "tempo_cliente_meses",
+    "mensalidade_rs",
+    "chamados_suporte",
+    "atrasos_6m",
+    "tipo_contrato_Anual",
+    "tipo_contrato_Bienal",
+    "tipo_contrato_Desconhecido",
+    "tipo_contrato_Mensal",
+    "forma_pagamento_Boleto",
+    "forma_pagamento_Cartão",
+    "forma_pagamento_Desconhecido",
+    "forma_pagamento_Pix",
+    "fibra_optica",
+    "debito_automatico"
+  ],
+  "versao_sklearn": "1.8.0"
+}

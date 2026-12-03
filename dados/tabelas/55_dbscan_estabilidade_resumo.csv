@@ -1,0 +1,3 @@
+﻿solucao,tipo,ARI_total_mean,ARI_total_min,ARI_total_max,ARI_sem_ruido_comum_mean,ARI_sem_ruido_comum_min,ARI_sem_ruido_comum_max,cobertura_comum_pct_mean,cobertura_comum_pct_min,cobertura_comum_pct_max,ruido_pct_mean,ruido_pct_min,ruido_pct_max,n_clusters_mean,n_clusters_min,n_clusters_max
+principal,permutacao,1.0,1.0,1.0,1.0,1.0,1.0,84.88977955911824,84.88977955911824,84.88977955911824,15.110220440881765,15.110220440881763,15.110220440881763,9.0,9,9
+principal,subamostra,0.9106715284407134,0.9045223673949228,0.9202716897334005,0.9939276402896061,0.9877733102693801,0.9973324705655201,81.05711422845692,80.86172344689379,81.3376753507014,18.942885771543086,18.662324649298597,19.138276553106213,10.4,10,11

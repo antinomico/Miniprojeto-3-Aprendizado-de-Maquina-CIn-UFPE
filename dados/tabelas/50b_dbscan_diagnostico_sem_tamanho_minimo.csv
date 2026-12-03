@@ -1,0 +1,2 @@
+﻿representacao,eps,min_samples,n_clusters,n_agrupados,ruido_pct,cobertura_pct,centrais_pct,maior_cluster_pct,menor_cluster_pct,admissivel,tempo_ajuste_s,silhouette,silhouette_gower,silhouette_propria,CH,DB,admissivel_operacional
+One-hot ponderado,1.1973,10,2,4671,6.39278557114229,93.60721442885772,80.0,99.87154784842646,0.12845215157353887,True,0.26367224600107875,0.23574957251548767,0.08346730470657349,0.2525887191295624,14.409932247784978,0.85421340269322,False

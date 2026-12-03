@@ -1,0 +1,6 @@
+﻿criterio,k
+Elbow,6
+Calinski-Harabasz,2
+Davies-Bouldin,5
+Silhouette,2
+BIC (GMM auxiliar),15

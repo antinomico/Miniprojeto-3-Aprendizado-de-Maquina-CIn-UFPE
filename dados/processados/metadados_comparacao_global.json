@@ -1,0 +1,57 @@
+{
+  "configuracoes": {
+    "K-Means k=2": {
+      "algoritmo": "K-Means",
+      "k": 2,
+      "gamma": null,
+      "papel": "principal"
+    },
+    "K-Means k=6": {
+      "algoritmo": "K-Means",
+      "k": 6,
+      "gamma": null,
+      "papel": "alternativa"
+    },
+    "K-Prototypes k=2": {
+      "algoritmo": "K-Prototypes",
+      "k": 2,
+      "gamma": 1.0,
+      "papel": "principal"
+    },
+    "K-Prototypes k=6": {
+      "algoritmo": "K-Prototypes",
+      "k": 6,
+      "gamma": 1.0,
+      "papel": "alternativa"
+    },
+    "DBSCAN principal": {
+      "algoritmo": "DBSCAN",
+      "papel": "principal",
+      "representacao": "Euclidiana Z",
+      "eps": 1.144,
+      "min_samples": 10
+    }
+  },
+  "colunas_rotulos": {
+    "K-Means k=2": "cluster_kmeans_k2",
+    "K-Means k=6": "cluster_kmeans_k6",
+    "K-Prototypes k=2": "cluster_kprototypes_k2",
+    "K-Prototypes k=6": "cluster_kprototypes_k6",
+    "DBSCAN principal": "cluster_dbscan_principal"
+  },
+  "n_populacao": 4990,
+  "n_subconjunto_comum": 4236,
+  "sementes_subamostras": [
+    42,
+    7,
+    19,
+    73,
+    101
+  ],
+  "fracao_subamostras": 0.8,
+  "variancia_pca_explicada": [
+    0.23713751381542783,
+    0.19134520593878443
+  ],
+  "numeracao": "1 a k; -1 para ruido"
+}

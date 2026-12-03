@@ -1,0 +1,102 @@
+{
+  "implementacao": "NumPy/SciPy — médias e modas, inicializações múltiplas",
+  "configuracao": {
+    "n_init": 5,
+    "max_iter": 150,
+    "seed": 42,
+    "init": "ponderada"
+  },
+  "ks_testados": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "gammas_testados": [
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "votacao": {
+    "votos": {
+      "Elbow": 6,
+      "Calinski-Harabasz": 2,
+      "Davies-Bouldin": 5,
+      "Silhouette": 2,
+      "BIC (GMM auxiliar)": 15
+    },
+    "contagem": {
+      "2": 2,
+      "5": 1,
+      "6": 1,
+      "15": 1
+    },
+    "empatados": [
+      2
+    ],
+    "k_escolhido": 2,
+    "bic_na_fronteira": true
+  },
+  "k_principal": 2,
+  "gamma": 1.0,
+  "k_alternativo": 6,
+  "ks_caracterizados": [
+    2,
+    6
+  ],
+  "sementes_estabilidade": [
+    42,
+    7,
+    19,
+    73,
+    101
+  ],
+  "rotulos_exportados": "1 a k",
+  "atributos_numericos": [
+    "tempo_cliente_meses",
+    "mensalidade_rs",
+    "chamados_suporte",
+    "atrasos_6m"
+  ],
+  "atributos_categoricos": [
+    "tipo_contrato",
+    "forma_pagamento",
+    "fibra_optica",
+    "debito_automatico"
+  ],
+  "mapas_categoricos": {
+    "tipo_contrato": {
+      "Anual": 0,
+      "Bienal": 1,
+      "Desconhecido": 2,
+      "Mensal": 3
+    },
+    "forma_pagamento": {
+      "Boleto": 0,
+      "Cartão": 1,
+      "Desconhecido": 2,
+      "Pix": 3
+    },
+    "fibra_optica": {
+      "0": 0,
+      "1": 1
+    },
+    "debito_automatico": {
+      "0": 0,
+      "1": 1
+    }
+  }
+}
